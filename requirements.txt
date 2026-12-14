@@ -1,0 +1,8 @@
+streamlit>=1.51
+numpy
+pandas
+scipy
+altair>=5
+joblib
+scikit-learn==1.6.1
+scikit-learn

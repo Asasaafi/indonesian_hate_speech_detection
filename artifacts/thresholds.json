@@ -1,0 +1,65 @@
+{
+  "model": "BR + LinearSVM",
+  "strategy_skenario4": "LinearSVM",
+  "components": [
+    "LinearSVM"
+  ],
+  "score_type": "probability",
+  "mode": "per-label",
+  "labels": [
+    "HS",
+    "Abusive",
+    "HS_Individual",
+    "HS_Group",
+    "HS_Religion",
+    "HS_Race",
+    "HS_Physical",
+    "HS_Gender",
+    "HS_Other",
+    "HS_Weak",
+    "HS_Moderate",
+    "HS_Strong"
+  ],
+  "thresholds": {
+    "HS": 0.5,
+    "Abusive": 0.5,
+    "HS_Individual": 0.5,
+    "HS_Group": 0.5,
+    "HS_Religion": 0.44,
+    "HS_Race": 0.5,
+    "HS_Physical": 0.5,
+    "HS_Gender": 0.5,
+    "HS_Other": 0.28,
+    "HS_Weak": 0.35,
+    "HS_Moderate": 0.32,
+    "HS_Strong": 0.5
+  },
+  "thresholds_candidate": {
+    "HS": 0.5,
+    "Abusive": 0.5,
+    "HS_Individual": 0.41,
+    "HS_Group": 0.5,
+    "HS_Religion": 0.44,
+    "HS_Race": 0.5,
+    "HS_Physical": 0.5,
+    "HS_Gender": 0.82,
+    "HS_Other": 0.28,
+    "HS_Weak": 0.35,
+    "HS_Moderate": 0.32,
+    "HS_Strong": 0.43
+  },
+  "valid_default": {
+    "Micro-F1": 0.734419446599431,
+    "Macro-F1": 0.6652256805808018,
+    "Hamming Loss": 0.08975703548330712
+  },
+  "valid_optimized": {
+    "Micro-F1": 0.7429467084639498,
+    "Macro-F1": 0.6791187200579052,
+    "Hamming Loss": 0.09316553050166054
+  },
+  "model_files": [
+    "/kaggle/working/skenario3/model_LinearSVM.joblib"
+  ],
+  "note": "Threshold dicari di validation set dari model yang dilatih di train saja. Test set belum dipakai."
+}

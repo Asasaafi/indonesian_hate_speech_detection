@@ -1,0 +1,42 @@
+{
+  "model": "BR + LinearSVM",
+  "threshold_mode": "per-label",
+  "thresholds": {
+    "HS": 0.5,
+    "Abusive": 0.5,
+    "HS_Individual": 0.5,
+    "HS_Group": 0.5,
+    "HS_Religion": 0.44,
+    "HS_Race": 0.5,
+    "HS_Physical": 0.5,
+    "HS_Gender": 0.5,
+    "HS_Other": 0.28,
+    "HS_Weak": 0.35,
+    "HS_Moderate": 0.32,
+    "HS_Strong": 0.5
+  },
+  "test_default": {
+    "Micro-F1": 0.7482145175951175,
+    "Macro-F1": 0.6938556334747767,
+    "Hamming Loss": 0.08473169026393987
+  },
+  "test_optimized": {
+    "Micro-F1": 0.7514268366727384,
+    "Macro-F1": 0.7034735994154814,
+    "Hamming Loss": 0.08945114490473693
+  },
+  "test_f1_per_label_optimized": {
+    "HS": 0.8248981966259453,
+    "Abusive": 0.8882943143812709,
+    "HS_Individual": 0.7147087857847977,
+    "HS_Group": 0.6264591439688716,
+    "HS_Religion": 0.6637554585152838,
+    "HS_Race": 0.7262569832402235,
+    "HS_Physical": 0.62,
+    "HS_Gender": 0.5523809523809524,
+    "HS_Other": 0.7522281639928698,
+    "HS_Weak": 0.6745240253853128,
+    "HS_Moderate": 0.5504950495049505,
+    "HS_Strong": 0.847682119205298
+  }
+}
